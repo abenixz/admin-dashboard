@@ -1,0 +1,358 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: JakartaSans;
+    src: url('/fonts/PlusJakartaSans-VariableFont_wght.ttf') format('woff2');
+}
+
+.main-container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 1fr;
+    font-family: JakartaSans, system-ui, -apple-system, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+p {
+    color: #696969;
+    font-size: 15px;
+}
+
+h3 {
+    font-size: 15px;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 18px;
+    padding-bottom: 20px;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #1992d4;
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    gap: 60px;
+    padding-left: 10px;
+}
+
+/* 
+side bar styles
+*/
+
+.sidebar-logo {
+    width: 100%;
+    padding: 15px 10px;
+}
+
+.sidebar-logo a {
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    color: white;
+}
+
+.sidebar-logo a img {
+    width: 40px;
+    height: 40px;
+}
+
+.sidebar-nav {
+    width: 100%;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0px 20px;
+    font-weight: 600;
+}
+
+.nav-list a span {
+    padding-left: 20px;
+}
+
+.nav-list a img {
+    width: 20px;
+    height: 20px;
+}
+
+.nav-list-top,
+.nav-list-bottom,
+.nav-list-top a,
+.nav-list-bottom a {
+    list-style: none;
+    text-decoration: none;
+    color: white;
+}
+
+.sidebar-nav ul li {
+    padding-bottom: 10px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+}
+
+.body-container {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 200px 5fr;
+}
+
+.body-container-top {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3fr 5fr;
+    padding: 10px 30px;
+    border-bottom: 1px solid rgba(1, 8, 12, 0.241);
+}
+
+.body-container-top-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* search box */
+.search {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    align-items: center;
+}
+
+.search-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-icon img {
+    width: 30px;
+    height: 30px;
+}
+
+.search form input {
+    width: 100%;
+    height: 35px;
+    border-radius: 25px;
+    border: 2px solid rgba(128, 128, 128, 0.5);
+}
+
+.search form {
+    width: 80%;
+}
+
+/* top bar right */
+.account-area {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+    padding-right: 15px;
+}
+
+.notify-icon img {
+    width: 20px;
+    height: 20px;
+}
+
+.account-avatar-medium img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.account-avatar-medium {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #1992d49c;
+    overflow: hidden;
+    padding: 4px;
+}
+
+.account-user-name {
+    font-weight: 600;
+}
+
+/* bottom half of top bar style */
+.body-container-top-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-card-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.buttons-topBar {
+    display: flex;
+    gap: 15px;
+}
+
+.account-avatar-big {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 4px;
+}
+
+.account-avatar-big img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.user-name {
+    font-weight: 800;
+}
+
+/* buttons */
+.btn {
+    background-color: #1992d4;
+    padding: 10px 25px;
+    border: 0px;
+    border-radius: 25px;
+    color: white;
+    font-family: JakartaSans, system-ui, -apple-system, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 15px;
+}
+
+.body-container-bottom {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 1fr;
+    padding-top: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 15px;
+}
+
+/* projects */
+.project-container>h3 {
+    padding-bottom: 10px;
+}
+
+.projects-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.projects {
+    background-color: white;
+    border-left: 7px solid rgb(220, 173, 30);
+    border-radius: 6px;
+    padding: 20px;
+    max-height: 200px;
+    overflow: auto;
+
+}
+
+.projects-card-bottom-icons {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 20px 0px 0px 0px;
+    gap: 15px;
+}
+
+
+.project-card-icons {
+    width: 20px;
+    height: 20px;
+}
+
+.source-project-icon {
+    width: 19px;
+    height: 19px;
+}
+
+
+.body-container-right-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* announcements */
+.announcements-right-bar {
+    padding: 20px;
+}
+
+.announcements-container {
+    padding: 10px 20px;
+    border-bottom: 1px solid rgba(1, 8, 12, 0.241);
+}
+
+.announcements {
+    max-width: 200px;
+    padding-bottom: 30px;
+}
+
+/* trending area */
+
+.trending-section {
+    padding: 5px 20px;
+}
+
+.user-card-right-bar-area {
+    max-width: 200px;
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.account-avatar-small img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.account-avatar-small {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 4px;
+}
+
+.user-greeting-right-bar {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.user-name-right-bar {
+    font-size: 13px;
+    color: #696969;
+}
